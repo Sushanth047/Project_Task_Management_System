@@ -1,0 +1,955 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\dtos\\taskresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\dtos\\taskresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\dtos\\projectresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\dtos\\projectresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\dtos\\projectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\dtos\\projectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\dtos\\notificationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\dtos\\notificationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\repositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\repositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\repositories\\inotificationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\repositories\\inotificationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\repositories\\iprojectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\repositories\\iprojectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\repositories\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\repositories\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\repositories\\notificationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\repositories\\notificationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\repositories\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\repositories\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\services\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\services\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\services\\iprojectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\services\\iprojectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\services\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\services\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\services\\projectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\services\\projectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\dtomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\dtomapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C65023-9535-484C-8FBC-1AD8E2DA8015}|ProjectManagementSystem.Tests\\ProjectManagementSystem.Tests.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.tests\\services\\taskservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C65023-9535-484C-8FBC-1AD8E2DA8015}|ProjectManagementSystem.Tests\\ProjectManagementSystem.Tests.csproj|solutionrelative:projectmanagementsystem.tests\\services\\taskservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C65023-9535-484C-8FBC-1AD8E2DA8015}|ProjectManagementSystem.Tests\\ProjectManagementSystem.Tests.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.tests\\services\\projectservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C65023-9535-484C-8FBC-1AD8E2DA8015}|ProjectManagementSystem.Tests\\ProjectManagementSystem.Tests.csproj|solutionrelative:projectmanagementsystem.tests\\services\\projectservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C65023-9535-484C-8FBC-1AD8E2DA8015}|ProjectManagementSystem.Tests\\ProjectManagementSystem.Tests.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.tests\\services\\jwtservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C65023-9535-484C-8FBC-1AD8E2DA8015}|ProjectManagementSystem.Tests\\ProjectManagementSystem.Tests.csproj|solutionrelative:projectmanagementsystem.tests\\services\\jwtservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C65023-9535-484C-8FBC-1AD8E2DA8015}|ProjectManagementSystem.Tests\\ProjectManagementSystem.Tests.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.tests\\services\\authservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C65023-9535-484C-8FBC-1AD8E2DA8015}|ProjectManagementSystem.Tests\\ProjectManagementSystem.Tests.csproj|solutionrelative:projectmanagementsystem.tests\\services\\authservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\models\\taskdependency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\models\\taskdependency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\dtos\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\dtos\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\services\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\services\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C65023-9535-484C-8FBC-1AD8E2DA8015}|ProjectManagementSystem.Tests\\ProjectManagementSystem.Tests.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.tests\\projectmanagementsystem.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{55C65023-9535-484C-8FBC-1AD8E2DA8015}|ProjectManagementSystem.Tests\\ProjectManagementSystem.Tests.csproj|solutionrelative:projectmanagementsystem.tests\\projectmanagementsystem.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C65023-9535-484C-8FBC-1AD8E2DA8015}|ProjectManagementSystem.Tests\\ProjectManagementSystem.Tests.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C65023-9535-484C-8FBC-1AD8E2DA8015}|ProjectManagementSystem.Tests\\ProjectManagementSystem.Tests.csproj|solutionrelative:projectmanagementsystem.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\dtos\\userregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\dtos\\userregisterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\dtos\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\dtos\\userlogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\projectmanagementsystem.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\projectmanagementsystem.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\helpers\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\helpers\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\migrations\\20251126194538_setup3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\migrations\\20251126194538_setup3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\dtos\\projectquerydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\dtos\\projectquerydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|d:\\onedrive - winwire\\.net project\\projectmanagementsystem.sln\\projectmanagementsystem.api\\dtos\\taskquerydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}|ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj|solutionrelative:projectmanagementsystem.api\\dtos\\taskquerydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:17:29.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NotificationController.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Controllers\\NotificationController.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Controllers\\NotificationController.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Controllers\\NotificationController.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Controllers\\NotificationController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:17:29.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProjectsController.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Controllers\\ProjectsController.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Controllers\\ProjectsController.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Controllers\\ProjectsController.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Controllers\\ProjectsController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T06:50:06.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Controllers\\TasksController.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAswFgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:17:29.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAcwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:17:29.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskResponseDto.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\TaskResponseDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\DTOs\\TaskResponseDto.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\TaskResponseDto.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\DTOs\\TaskResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T10:06:56.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProjectResponseDto.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\ProjectResponseDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\DTOs\\ProjectResponseDto.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\ProjectResponseDto.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\DTOs\\ProjectResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T10:58:41.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProjectDto.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\ProjectDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\DTOs\\ProjectDto.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\ProjectDto.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\DTOs\\ProjectDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:17:29.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NotificationDto.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\NotificationDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\DTOs\\NotificationDto.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\NotificationDto.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\DTOs\\NotificationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:17:29.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Models\\User.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Models\\User.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Models\\User.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:17:29.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Repositories\\GenericRepository.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:23:05.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Repositories\\IGenericRepository.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\IGenericRepository.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Repositories\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:22:08.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "INotificationRepository.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\INotificationRepository.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Repositories\\INotificationRepository.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\INotificationRepository.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Repositories\\INotificationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:47:17.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IProjectRepository.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\IProjectRepository.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Repositories\\IProjectRepository.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\IProjectRepository.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Repositories\\IProjectRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:23:22.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ITaskRepository.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\ITaskRepository.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Repositories\\ITaskRepository.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\ITaskRepository.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Repositories\\ITaskRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:23:48.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Repositories\\IUserRepository.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:24:08.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "NotificationRepository.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\NotificationRepository.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Repositories\\NotificationRepository.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\NotificationRepository.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Repositories\\NotificationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:47:36.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProjectRepository.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\ProjectRepository.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Repositories\\ProjectRepository.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\ProjectRepository.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Repositories\\ProjectRepository.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwBQAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:23:32.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Repositories\\TaskRepository.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\TaskRepository.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Repositories\\TaskRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:23:56.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Repositories\\UserRepository.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowBEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:24:20.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Services\\AuthService.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\AuthService.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Services\\AuthService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAwwDgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:30:23.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "INotificationService.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\INotificationService.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Services\\INotificationService.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\INotificationService.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Services\\INotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:52:29.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IProjectService.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\IProjectService.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Services\\IProjectService.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\IProjectService.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Services\\IProjectService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:31:08.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ITaskService.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\ITaskService.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Services\\ITaskService.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\ITaskService.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Services\\ITaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:31:36.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Services\\IUserService.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\IUserService.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Services\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:30:41.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Services\\JwtService.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\JwtService.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Services\\JwtService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:17:29.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\NotificationService.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Services\\NotificationService.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\NotificationService.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Services\\NotificationService.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAcwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:52:36.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ProjectService.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\ProjectService.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Services\\ProjectService.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\ProjectService.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Services\\ProjectService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:31:22.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\TaskService.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Services\\TaskService.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\TaskService.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Services\\TaskService.cs",
+              "ViewState": "AgIAACgBAAAAAAAAAAAswB8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:31:47.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Services\\UserService.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\UserService.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Services\\UserService.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAcwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:30:53.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Program.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Program.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Program.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Program.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAwHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T06:05:59.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DTOMapper.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOMapper.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\DTOMapper.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOMapper.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\DTOMapper.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAACQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T05:25:04.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TaskServiceTests.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Tests\\Services\\TaskServiceTests.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Tests\\Services\\TaskServiceTests.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Tests\\Services\\TaskServiceTests.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Tests\\Services\\TaskServiceTests.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAYwNYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:42:43.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ProjectServiceTests.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Tests\\Services\\ProjectServiceTests.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Tests\\Services\\ProjectServiceTests.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Tests\\Services\\ProjectServiceTests.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Tests\\Services\\ProjectServiceTests.cs",
+              "ViewState": "AgIAAN8AAAAAAAAAAAAAwAYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:15:49.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "JwtServiceTests.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Tests\\Services\\JwtServiceTests.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Tests\\Services\\JwtServiceTests.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Tests\\Services\\JwtServiceTests.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Tests\\Services\\JwtServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:14:50.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AuthServiceTests.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Tests\\Services\\AuthServiceTests.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Tests\\Services\\AuthServiceTests.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Tests\\Services\\AuthServiceTests.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Tests\\Services\\AuthServiceTests.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAmwLIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T05:55:46.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "TaskDependency.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Models\\TaskDependency.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Models\\TaskDependency.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Models\\TaskDependency.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Models\\TaskDependency.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T06:00:44.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "TaskDto.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\TaskDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\DTOs\\TaskDto.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\TaskDto.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\DTOs\\TaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:17:29.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAUwDAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T07:24:17.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\appsettings.json",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\appsettings.json",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-24T12:17:29.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IJwtService.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\IJwtService.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Services\\IJwtService.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\IJwtService.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Services\\IJwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:17:29.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Services\\IAuthService.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Services\\IAuthService.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:29:57.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Models\\Notification.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Models\\Notification.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Models\\Notification.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Models\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:17:29.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Project.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Models\\Project.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Models\\Project.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Models\\Project.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Models\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:17:29.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Tests\\UnitTest1.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T09:48:29.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ProjectManagementSystem.Tests.csproj",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Tests\\ProjectManagementSystem.Tests.csproj",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Tests\\ProjectManagementSystem.Tests.csproj",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Tests\\ProjectManagementSystem.Tests.csproj",
+              "RelativeToolTip": "ProjectManagementSystem.Tests\\ProjectManagementSystem.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-03T10:41:37.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "UserRegisterDto.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\UserRegisterDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\DTOs\\UserRegisterDto.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\UserRegisterDto.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\DTOs\\UserRegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:17:29.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "UserLoginDto.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\UserLoginDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\DTOs\\UserLoginDto.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\UserLoginDto.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\DTOs\\UserLoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:31:39.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\DTOs\\UserDto.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\UserDto.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\DTOs\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:17:29.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ProjectManagementSystem.Api.csproj",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\ProjectManagementSystem.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-03T05:19:41.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Helpers\\SeedData.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Helpers\\SeedData.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Helpers\\SeedData.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Helpers\\SeedData.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwB4AAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T12:32:28.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Models\\TaskItem.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Models\\TaskItem.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Models\\TaskItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T12:17:29.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T11:15:35.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "20251126194538_setup3.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Migrations\\20251126194538_setup3.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\Migrations\\20251126194538_setup3.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\Migrations\\20251126194538_setup3.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\Migrations\\20251126194538_setup3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T11:15:44.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "TaskQueryDto.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\TaskQueryDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\DTOs\\TaskQueryDto.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\TaskQueryDto.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\DTOs\\TaskQueryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:56:37.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ProjectQueryDto.cs",
+              "DocumentMoniker": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\ProjectQueryDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagementSystem.Api\\DTOs\\ProjectQueryDto.cs",
+              "ToolTip": "D:\\OneDrive - WinWire\\.NET Project\\ProjectManagementSystem.sln\\ProjectManagementSystem.Api\\DTOs\\ProjectQueryDto.cs",
+              "RelativeToolTip": "ProjectManagementSystem.Api\\DTOs\\ProjectQueryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T07:57:14.226Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

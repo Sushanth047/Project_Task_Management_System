@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11217.181 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjectManagementSystem.Api", "ProjectManagementSystem.Api\ProjectManagementSystem.Api.csproj", "{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProjectManagementSystem.Tests", "ProjectManagementSystem.Tests\ProjectManagementSystem.Tests.csproj", "{55C65023-9535-484C-8FBC-1AD8E2DA8015}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3EF6CA07-4EFA-49EF-9A71-9A4089A575B5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{55C65023-9535-484C-8FBC-1AD8E2DA8015}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{55C65023-9535-484C-8FBC-1AD8E2DA8015}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{55C65023-9535-484C-8FBC-1AD8E2DA8015}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{55C65023-9535-484C-8FBC-1AD8E2DA8015}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6D7F5AA7-55AB-46B6-9480-6B72C35900E3}
+	EndGlobalSection
+EndGlobal

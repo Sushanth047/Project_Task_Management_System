@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f3f6ff;
+  --muted: #6b7280;
+}
+
+.card-center {
+  @apply bg-white rounded-xl shadow-card p-6;
+}
+
+.sidebar-profile-photo {
+  @apply w-32 h-16 rounded-full object-cover;
+}
